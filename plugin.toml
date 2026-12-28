@@ -1,11 +1,11 @@
 id = "community.wakatime"
 name = "WakaTime"
-version = "0.1.1"
+version = "0.1.2"
 description = "Tracks your coding time with WakaTime (uses the wakatime-cli and ~/.wakatime.cfg)."
 authors = []
 license = "MIT"
 categories = ["tools"]
-engines.openidea = "^1.15"
+engines.openidea = "^1.21"
 wasm = "dist/plugin.wasm"
 # Starts with the IDE so it can subscribe to edits; file events and the
 # 5-minute schedule wake it again after it is reclaimed while idle.
@@ -21,8 +21,9 @@ activation = [
 [capabilities]
 # events:                  file opened / saved / focused / edited
 # project.read:            the project folder sent to WakaTime
+# editor.read:             needed by the host to report edits (document-changed)
 # process:wakatime-cli:    sends the heartbeats (must be on PATH when you allow it)
-required = ["events", "project.read", "process:wakatime-cli"]
+required = ["events", "project.read", "editor.read", "process:wakatime-cli"]
 
 [[contributes.commands]]
 id = "dashboard"

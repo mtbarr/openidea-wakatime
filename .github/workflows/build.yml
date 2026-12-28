@@ -12,7 +12,7 @@ permissions:
 
 env:
   # Keep in sync with the openidea-plugin tag in Cargo.toml.
-  OPENIDEA_VERSION: v0.1.51
+  OPENIDEA_VERSION: v0.1.61
 
 jobs:
   build:

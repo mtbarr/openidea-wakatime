@@ -9,7 +9,7 @@ and shows today's time in the status bar.
 
 ## Requirements
 
-- OpenIDEA 0.1.51+ (plugin API 1.15).
+- OpenIDEA 0.1.58+ (plugin API 1.21).
 - `wakatime-cli` on `PATH` **before** you allow the `process:wakatime-cli` permission
   (OpenIDEA pins the program's path and hash when you allow it).
   On Windows: copy `%USERPROFILE%\.wakatime\wakatime-cli-windows-amd64.exe` to
